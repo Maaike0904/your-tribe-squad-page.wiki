@@ -2,7 +2,7 @@ Welkom op mijn persoonlijke wiki. Hierbij vertel ik meer over mijn proces tijden
 
 ## Navigeer door mijn wiki:
 
-* 👀 Analyseren
+* 👀 [Analyseren](https://github.com/Maaike0904/your-tribe-squad-page/wiki/Analyseren)
 * 📐 Ontwerpen
 * 🔨 Bouwen
 * 🛠 Integreren
