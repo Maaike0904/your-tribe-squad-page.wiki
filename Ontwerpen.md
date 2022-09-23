@@ -9,3 +9,9 @@ We hebben ook samen gekeken met elkaar hoe we elkaars schetsen kunnen combineren
 
 Onze inspiratie is een newspaper met vliegtuigraampjes en persoonlijke hobby's etc, erin toepassen.
 
+Daar hebben we iets duidelijkere schetsen gemaakt voor de indeling.
+![WhatsApp Image 2022-09-23 at 11 38 55](https://user-images.githubusercontent.com/112861144/191949901-c15eefe7-88c4-4b3d-8a19-c21175d1ca94.jpeg)
+
+
+
+
