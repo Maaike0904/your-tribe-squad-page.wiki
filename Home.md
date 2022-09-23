@@ -2,8 +2,6 @@ Welkom op mijn persoonlijke wiki. Hierbij vertel ik meer over mijn proces tijden
 
 ## Navigeer door mijn wiki:
 
-***
-
 * 👀 Analyseren
 * 📐 Ontwerpen
 * 🔨 Bouwen
