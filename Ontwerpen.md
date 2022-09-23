@@ -12,6 +12,16 @@ Onze inspiratie is een newspaper met vliegtuigraampjes en persoonlijke hobby's e
 Daar hebben we iets duidelijkere schetsen gemaakt voor de indeling.
 ![WhatsApp Image 2022-09-23 at 11 38 55](https://user-images.githubusercontent.com/112861144/191949901-c15eefe7-88c4-4b3d-8a19-c21175d1ca94.jpeg)
 
+Nazneen en Marwa hadden besloten welke achtergrond we zouden kiezen, en ik ben bezig geweest met de fonts. Hier heb ik een bestand van gemaakt om te visualiseren wat ik bedoelde voor mijn teamgenoten.
+
+<img width="681" alt="Schermafbeelding 2022-09-21 om 13 02 04" src="https://user-images.githubusercontent.com/112861144/191950620-9fdc46ff-4d82-4264-94c7-8956d709240b.png">
+
+Hier heb ik ook de cijfers en dergelijke uitgeschreven wat wat moet zijn:
+H1> DM Serif Display - 100pt - Regular - #000000 - In kapitalen/hoofdletters
+H2> DM Serif Display - 70pt - Regular - #000000 - In normale letters
+Tussenkopjes> PT serif - 27pt - Regular - #000000 - In kapitalen/hoofdletters - undeline - letterafstand: 60pt
+Broodtekst> PT serif - 27pt - Regular - #000000 - Normale letters - letterafstand: 60pt
+Bijschrift> DM Serif Display - 35pt - Italic - #000000 - Normale letters
 
 
 
