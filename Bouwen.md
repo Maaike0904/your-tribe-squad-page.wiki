@@ -1,4 +1,5 @@
-Ik ben zelf vooral bezig geweest met het verzamelen van de foto's, informatie en de linkjes naar de visitekaartjes. 
+Als eerst heb ik overlegd met Marwa en Nazneen wie wat zou doen voor de landingspagina. Toen ben ik begonnen met de foto's verzamelen en daar ben ik eigenlijk mee verder gegaan voor alles. Ik ben dus vooral bezig geweest met het verzamelen van de foto's, informatie en de linkjes naar de visitekaartjes. 
+
 <img width="408" alt="Schermafbeelding 2022-09-23 om 13 29 53" src="https://user-images.githubusercontent.com/112861144/191951353-63a60125-53a3-4c90-85a8-ef272b55f545.png">
 <img width="408" alt="Schermafbeelding 2022-09-23 om 13 30 00" src="https://user-images.githubusercontent.com/112861144/191951356-4dac12e0-e4c9-41d6-9907-d0eb6791dd7a.png">
 <img width="408" alt="Schermafbeelding 2022-09-23 om 13 30 27" src="https://user-images.githubusercontent.com/112861144/191951358-599cd10e-f96e-412c-b1fa-550572978a3d.png">
