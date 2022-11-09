@@ -43,3 +43,5 @@ _Hier heb ik mezelf goed aan gehouden. Ik heb mezelf gepusht om mijn taken op ti
 * Visitekaartje pagina’s
 
 _Ik heb mijn rollen goed op mij genomen, en als ik klaar was met mijn taak heb ik gevraagd of ik iemand nog kon helpen. Ik ben voornamelijk bezig geweest met het verzamelen van de foto’s, informatie en links._
+
+Ga gelijk door naar ✨[bouwen](https://github.com/Maaike0904/your-tribe-squad-page/wiki/Bouwen)✨ 
