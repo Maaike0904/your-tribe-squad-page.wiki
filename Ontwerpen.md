@@ -23,4 +23,4 @@ Hier heb ik ook de cijfers en dergelijke uitgeschreven wat wat moet zijn:
 * Broodtekst> PT serif - 27pt - Regular - #000000 - Normale letters - letterafstand: 60pt
 * Bijschrift> DM Serif Display - 35pt - Italic - #000000 - Normale letters
 
-Ga gelijk door naar ✨[bouwen]✨(https://github.com/Maaike0904/your-tribe-squad-page/wiki/Bouwen)
+Ga gelijk door naar ✨[bouwen](https://github.com/Maaike0904/your-tribe-squad-page/wiki/Bouwen) ✨ 
