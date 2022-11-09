@@ -1,1 +1,3 @@
 Ik heb samen met Youssra besproken hoe we het best alle html- en-css -bestanden erin konden zetten. Hierbij zijn we tot de conclusie gekomen dat iedereen apart linkt naar haar eigen css bestand. Dit betekend dus dat iedereen haar css-bestand een aparte naam moet geven en die moet implementeren in haar HTML document. Verder hebben we besloten om voor ieder persoon een aparte HTML pagina aan te maken zodat dit goed te linken is aan elkaar. 
+
+Ga gelijk door naar ✨[testen](https://github.com/Maaike0904/your-tribe-squad-page/wiki/Testen) ✨ 
