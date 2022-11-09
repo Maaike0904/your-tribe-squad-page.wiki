@@ -13,3 +13,4 @@ Ik ben dus niet veel met bouwen bezig geweest. Ik heb daarna wel Youssra geholpe
 
 Ik heb de mugshots vierkant gemaakt, en iets meer ruimte eromheen gegeven zodat de tekst er niet te dicht op staat en de buttons mooier gemaakt.
 
+Ga gelijk door naar ✨[integreren](https://github.com/Maaike0904/your-tribe-squad-page/wiki/Integreren) ✨ 
