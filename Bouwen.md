@@ -11,6 +11,6 @@ Ik ben dus niet veel met bouwen bezig geweest. Ik heb daarna wel Youssra geholpe
 <img width="677" alt="Schermafbeelding 2022-09-22 om 22 01 56" src="https://user-images.githubusercontent.com/112861144/191951696-75eee4ed-bc37-43ec-912e-8273d79d14a8.png">
 <img width="669" alt="Schermafbeelding 2022-09-22 om 22 02 02" src="https://user-images.githubusercontent.com/112861144/191951702-4aa4039a-a9bb-4735-a16b-482fcff83bb2.png">
 
-Ik heb de mugshots vierkant gemaakt, en iets meer ruimte eromheen gegeven zodat de tekst er niet te dicht op staat en de buttons mooier gemaakt.
+Ik heb de mugshots vierkant gemaakt (op advies van mijn teamleden)|, en iets meer ruimte eromheen gegeven zodat de tekst er niet te dicht op staat en de buttons mooier gemaakt.
 
 Ga gelijk door naar ✨[integreren](https://github.com/Maaike0904/your-tribe-squad-page/wiki/Integreren) ✨ 
